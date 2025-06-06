@@ -2,6 +2,11 @@
 
 Here is my text.
 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 ## Heading 2
 
 ### Heading 3

@@ -12,3 +12,5 @@ Here is my text.
 ### Heading 3
 
 Welcome to the Technical-Writing-Test wiki!
+
+[ethandm421@gmail.com](mailto:ethandm421@gmail.com)

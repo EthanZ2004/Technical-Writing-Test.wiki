@@ -14,12 +14,6 @@ Here is my text.
 
 ## Heading 2
 
-<div align="left">
-<a href="https://www.youtube.com/watch?v=DVvpPhY-a5Y&ab_channel=TestImages">
-<img src="https://www.youtube.com/watch?v=DVvpPhY-a5Y&ab_channel=TestImages/o.jpg"style="width:100%;">
-</a>
-</div>
-
 ### This is a long title for a place to link to!
 
 Welcome to the Technical-Writing-Test wiki!
